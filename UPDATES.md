@@ -6,6 +6,13 @@ What has been added to [autosota.com](https://autosota.com), newest first. New c
 
 - New languages: French, Spanish, Portuguese and Arabic
 
+## November 2026 (BMW diagrams & replacement history, Toyota VIN build checks, part-number guides)
+
+- **BMW factory parts diagrams and replacement history:** BMW part pages now include factory exploded parts diagrams and printed replacement history, matching Toyota part pages.
+- **Toyota and Lexus VIN build-fact fit checks:** Looking up a Toyota or Lexus VIN now checks the vehicle's factory build facts directly against part fitment conditions.
+- **Part-number & VIN guides:** Published guides for reading [Toyota](https://autosota.com/articles/how-to-read-toyota-part-numbers), [BMW](https://autosota.com/articles/how-to-read-bmw-part-numbers), [Mercedes-Benz](https://autosota.com/articles/how-to-read-mercedes-benz-part-numbers), and [VW / Audi](https://autosota.com/articles/how-to-read-vw-audi-part-numbers) part numbers, [cross-referencing OEM numbers](https://autosota.com/articles/how-to-cross-reference-oem-part-numbers), and [finding parts by VIN](https://autosota.com/articles/how-to-find-car-parts-by-vin).
+- **Per-make VIN pages & spark plug chart:** Added make-specific VIN decoders for [Toyota](https://autosota.com/vin-decoder/toyota), [Nissan](https://autosota.com/vin-decoder/nissan), [Honda](https://autosota.com/vin-decoder/honda), [Mazda](https://autosota.com/vin-decoder/mazda), [Mitsubishi](https://autosota.com/vin-decoder/mitsubishi), and [Subaru](https://autosota.com/vin-decoder/subaru), plus the [NGK / Denso / Bosch / Champion / Beru spark plug cross-reference chart](https://autosota.com/cross-reference/spark-plugs).
+
 ## November 2026
 
 - **Car diagrams.** The car maker's own exploded-view drawings, with every part you can buy numbered.

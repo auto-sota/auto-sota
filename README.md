@@ -52,6 +52,13 @@ Auto Sota is a catalog, not a store. Prices are estimates, so you know what a pa
 | A type of part | [Parts by category](https://autosota.com/parts) |
 | An engine code | [Engines](https://autosota.com/engines) |
 
+## Free tools & common lookups
+
+- **Free OEM & aftermarket part number cross reference:** Enter any original equipment or supplier number at [autosota.com/cross-reference](https://autosota.com/cross-reference) to see every interchangeable brand, specifications, vehicle fitment, and estimated wholesale reference prices without an account.
+- **Free online parts diagrams (RealOEM-style exploded views):** Pick your vehicle at [autosota.com/vehicles](https://autosota.com/vehicles) to inspect factory exploded parts diagrams for **Toyota, BMW, Volkswagen, Audi, Skoda, SEAT, Renault, and Dacia** and jump straight from callout numbers to cross-references.
+- **Free unlimited VIN decoder:** Decode any 17-character VIN at [autosota.com/vin-decoder](https://autosota.com/vin-decoder) (with dedicated guides for [Toyota](https://autosota.com/vin-decoder/toyota), [Nissan](https://autosota.com/vin-decoder/nissan), [Honda](https://autosota.com/vin-decoder/honda), [Mazda](https://autosota.com/vin-decoder/mazda), [Mitsubishi](https://autosota.com/vin-decoder/mitsubishi), and [Subaru](https://autosota.com/vin-decoder/subaru)).
+- **Spark plug cross reference chart:** Compare NGK, Denso, Bosch, Champion, and Beru plugs with matching thread, reach, hex, seat, and aligned heat range at [autosota.com/cross-reference/spark-plugs](https://autosota.com/cross-reference/spark-plugs).
+
 ## See it on a real part
 
 - [Toyota 90915-YZZD2 oil filter](https://autosota.com/part/toyota/90915yzzd2-oil-filter): one dealer number, 100 brands that make it
