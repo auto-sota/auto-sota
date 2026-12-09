@@ -1,4 +1,4 @@
-<a href="https://autosota.com"><img src="assets/banner.png" alt="Auto Sota: 25 million part numbers. Free." width="100%"></a>
+<a href="https://autosota.com"><img src="assets/banner.png" alt="Auto Sota: 40 million part numbers. Free." width="100%"></a>
 
 <h1 align="center">The free car parts catalog</h1>
 
