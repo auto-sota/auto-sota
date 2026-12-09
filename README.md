@@ -3,7 +3,7 @@
 <h1 align="center">The free car parts catalog</h1>
 
 <p align="center">
-  25 million OEM and aftermarket part numbers · every brand that makes the same part<br>
+  40 million OEM and aftermarket part numbers · every brand that makes the same part<br>
   estimated wholesale prices · unlimited VIN decoding<br>
   <b>No sign-up. No paywall. Nothing to buy.</b>
 </p>
