@@ -4,7 +4,18 @@ What has been added to [autosota.com](https://autosota.com), newest first. New c
 
 ## Coming next
 
+- **Repair manuals**
+- **Custom wiring diagrams**
+- **Labour times**
 - New languages: French, Spanish, Portuguese and Arabic
+
+## December 2026
+
+- **Honda's own catalog.** 530,000+ parts fitted to Honda cars, and 199 cars new to the site.
+- **Hyundai and Kia's own catalog.** Over a million parts, 10 million part-to-car fits, 317 new cars, and VIN search.
+- **Mercedes-Benz's own catalog.** 150,000 parts diagrams, VIN search with over 50 million build records, and 900,000 cross references.
+- **7 million replacement numbers.** Old and new numbers for the same part, in the cross reference table on each part page.
+- **VIN decoder pages by make**, an **oil filter cross reference chart** and **brand cross reference pages**.
 
 ## November 2026 (BMW diagrams & replacement history, Toyota VIN build checks, part-number guides)
 
